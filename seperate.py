@@ -1,0 +1,6 @@
+numbers=input("enter the  three numbers:")
+n1, n2, n3 = numbers.split(",")
+sum=int(n1)+int(n2)+int(n3)
+product=int(n1)*int(n2)*int(n3)
+print(f"sum={sum}")
+print(f"product={product}")
