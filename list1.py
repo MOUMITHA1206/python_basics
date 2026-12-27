@@ -1,2 +1,2 @@
 list=["sugar","salt","pepper"]
-print(list)
+print(list [0])
